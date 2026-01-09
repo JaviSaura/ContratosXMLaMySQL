@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<contratos>
+    <contrato>
+        <adjudicatario>PROVEEDOR 1 SL</adjudicatario>
+        <importe>110.5</importe>
+        <fechaAdjudicacion>2016-01-02T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 2 SL</adjudicatario>
+        <importe>121.0</importe>
+        <fechaAdjudicacion>2016-01-03T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 3 SL</adjudicatario>
+        <importe>131.5</importe>
+        <fechaAdjudicacion>2016-01-04T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 4 SL</adjudicatario>
+        <importe>142.0</importe>
+        <fechaAdjudicacion>2016-01-05T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 5 SL</adjudicatario>
+        <importe>152.5</importe>
+        <fechaAdjudicacion>2016-01-06T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 6 SL</adjudicatario>
+        <importe>163.0</importe>
+        <fechaAdjudicacion>2016-01-07T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 7 SL</adjudicatario>
+        <importe>173.5</importe>
+        <fechaAdjudicacion>2016-01-08T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 8 SL</adjudicatario>
+        <importe>184.0</importe>
+        <fechaAdjudicacion>2016-01-09T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 9 SL</adjudicatario>
+        <importe>194.5</importe>
+        <fechaAdjudicacion>2016-01-10T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 10 SL</adjudicatario>
+        <importe>205.0</importe>
+        <fechaAdjudicacion>2016-01-11T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 11 SL</adjudicatario>
+        <importe>215.5</importe>
+        <fechaAdjudicacion>2016-01-12T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 12 SL</adjudicatario>
+        <importe>226.0</importe>
+        <fechaAdjudicacion>2016-01-13T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 13 SL</adjudicatario>
+        <importe>236.5</importe>
+        <fechaAdjudicacion>2016-01-14T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 14 SL</adjudicatario>
+        <importe>247.0</importe>
+        <fechaAdjudicacion>2016-01-15T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 15 SL</adjudicatario>
+        <importe>257.5</importe>
+        <fechaAdjudicacion>2016-01-16T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 16 SL</adjudicatario>
+        <importe>268.0</importe>
+        <fechaAdjudicacion>2016-01-17T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 17 SL</adjudicatario>
+        <importe>278.5</importe>
+        <fechaAdjudicacion>2016-01-18T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 18 SL</adjudicatario>
+        <importe>289.0</importe>
+        <fechaAdjudicacion>2016-01-19T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 19 SL</adjudicatario>
+        <importe>299.5</importe>
+        <fechaAdjudicacion>2016-01-20T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 20 SL</adjudicatario>
+        <importe>310.0</importe>
+        <fechaAdjudicacion>2016-01-21T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 21 SL</adjudicatario>
+        <importe>320.5</importe>
+        <fechaAdjudicacion>2016-01-22T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 22 SL</adjudicatario>
+        <importe>331.0</importe>
+        <fechaAdjudicacion>2016-01-23T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 23 SL</adjudicatario>
+        <importe>341.5</importe>
+        <fechaAdjudicacion>2016-01-24T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 24 SL</adjudicatario>
+        <importe>352.0</importe>
+        <fechaAdjudicacion>2016-01-25T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 25 SL</adjudicatario>
+        <importe>362.5</importe>
+        <fechaAdjudicacion>2016-01-26T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 26 SL</adjudicatario>
+        <importe>373.0</importe>
+        <fechaAdjudicacion>2016-01-27T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 27 SL</adjudicatario>
+        <importe>383.5</importe>
+        <fechaAdjudicacion>2016-01-28T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 28 SL</adjudicatario>
+        <importe>394.0</importe>
+        <fechaAdjudicacion>2016-01-29T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 29 SL</adjudicatario>
+        <importe>404.5</importe>
+        <fechaAdjudicacion>2016-01-30T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 30 SL</adjudicatario>
+        <importe>415.0</importe>
+        <fechaAdjudicacion>2016-01-31T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 31 SL</adjudicatario>
+        <importe>425.5</importe>
+        <fechaAdjudicacion>2016-02-01T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 32 SL</adjudicatario>
+        <importe>436.0</importe>
+        <fechaAdjudicacion>2016-02-02T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 33 SL</adjudicatario>
+        <importe>446.5</importe>
+        <fechaAdjudicacion>2016-02-03T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 34 SL</adjudicatario>
+        <importe>457.0</importe>
+        <fechaAdjudicacion>2016-02-04T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 35 SL</adjudicatario>
+        <importe>467.5</importe>
+        <fechaAdjudicacion>2016-02-05T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 36 SL</adjudicatario>
+        <importe>478.0</importe>
+        <fechaAdjudicacion>2016-02-06T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 37 SL</adjudicatario>
+        <importe>488.5</importe>
+        <fechaAdjudicacion>2016-02-07T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 38 SL</adjudicatario>
+        <importe>499.0</importe>
+        <fechaAdjudicacion>2016-02-08T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 39 SL</adjudicatario>
+        <importe>509.5</importe>
+        <fechaAdjudicacion>2016-02-09T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 40 SL</adjudicatario>
+        <importe>520.0</importe>
+        <fechaAdjudicacion>2016-02-10T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 41 SL</adjudicatario>
+        <importe>530.5</importe>
+        <fechaAdjudicacion>2016-02-11T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 42 SL</adjudicatario>
+        <importe>541.0</importe>
+        <fechaAdjudicacion>2016-02-12T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 43 SL</adjudicatario>
+        <importe>551.5</importe>
+        <fechaAdjudicacion>2016-02-13T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 44 SL</adjudicatario>
+        <importe>562.0</importe>
+        <fechaAdjudicacion>2016-02-14T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 45 SL</adjudicatario>
+        <importe>572.5</importe>
+        <fechaAdjudicacion>2016-02-15T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 46 SL</adjudicatario>
+        <importe>583.0</importe>
+        <fechaAdjudicacion>2016-02-16T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 47 SL</adjudicatario>
+        <importe>593.5</importe>
+        <fechaAdjudicacion>2016-02-17T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 48 SL</adjudicatario>
+        <importe>604.0</importe>
+        <fechaAdjudicacion>2016-02-18T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 49 SL</adjudicatario>
+        <importe>614.5</importe>
+        <fechaAdjudicacion>2016-02-19T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+    <contrato>
+        <adjudicatario>PROVEEDOR 50 SL</adjudicatario>
+        <importe>625.0</importe>
+        <fechaAdjudicacion>2016-02-20T00:00:00.000</fechaAdjudicacion>
+    </contrato>
+</contratos>
